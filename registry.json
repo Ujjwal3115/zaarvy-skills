@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-11-13T07:02:18.338Z",
+  "updated_at": "2026-12-08T17:54:13.288Z",
   "skills": [
     {
       "name": "anti-slop-ui",
@@ -39,12 +39,39 @@
       ]
     },
     {
+      "name": "diff-scope-lock",
+      "description": "Forces the agent to touch only the files and functions directly tied to the requested fix, refusing unrequested refactors, reformatting unrelated lines, or swapping libraries mid-task.",
+      "category": "guardrail",
+      "path": "skills/diff-scope-lock",
+      "tags": [
+        "guardrail"
+      ]
+    },
+    {
       "name": "env-auditor",
       "description": "Cross-checks process.env, os.getenv, and configuration calls across the repository against .env.example to catch missing, mismatched, or leaked variables before deployment.",
       "category": "devops",
       "path": "skills/env-auditor",
       "tags": [
         "devops"
+      ]
+    },
+    {
+      "name": "env-guard",
+      "description": "Stops agents from printing .env values, hardcoding fallback secrets or API keys, or exposing server-only environment variables on the client side in Next.js, Node.js, and Python apps.",
+      "category": "security",
+      "path": "skills/env-guard",
+      "tags": [
+        "security"
+      ]
+    },
+    {
+      "name": "error-boundary-craft",
+      "description": "Ensures async calls, API routes, and UI states handle timeouts, empty states, and malformed responses cleanly without leaking raw stack traces or swallowing errors silently.",
+      "category": "guardrail",
+      "path": "skills/error-boundary-craft",
+      "tags": [
+        "guardrail"
       ]
     },
     {
@@ -75,12 +102,30 @@
       ]
     },
     {
+      "name": "schema-migration-check",
+      "description": "Prompts a pre-flight safety checklist before modifying database tables, columns, indexes, or API payloads—flagging breaking changes, missing backfills, lock hazards, and silent row-level permission gaps.",
+      "category": "guardrail",
+      "path": "skills/schema-migration-check",
+      "tags": [
+        "guardrail"
+      ]
+    },
+    {
       "name": "scope-guard",
       "description": "Strictly forbids the agent from touching, \"cleaning up,\" or refactoring files outside the exact function/component you asked it to edit.",
       "category": "guardrail",
       "path": "skills/scope-guard",
       "tags": [
         "guardrail"
+      ]
+    },
+    {
+      "name": "test-before-done",
+      "description": "Prevents an agent from claiming a feature or fix is complete until it identifies edge cases, checks failure modes, and runs or proposes concrete verification steps rather than assuming the happy path works.",
+      "category": "testing",
+      "path": "skills/test-before-done",
+      "tags": [
+        "testing"
       ]
     }
   ]

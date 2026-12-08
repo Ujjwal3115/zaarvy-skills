@@ -40,6 +40,11 @@
 | [`context-diet`](skills/context-diet/SKILL.md) | `optimization` | Strips comments, docstrings, and redundant lines while preserving 100% functional logic (saves ~50–65% tokens). | Files > 100 lines, context compression, prompt pruning |
 | [`pr-distiller`](skills/pr-distiller/SKILL.md) | `code-analysis` | Distills multi-file unified git diffs into executive risk ratings, breaking change audits, and changelogs. | Git diff reviews, PR audits, pre-merge checks |
 | [`api-contract-mocker`](skills/api-contract-mocker/SKILL.md) | `mocking` | Synthesizes realistic JSON test fixtures and zero-dependency in-memory Fetch interceptors from OpenAPI/Swagger. | OpenAPI / Swagger specs, frontend mocking, API stubs |
+| [`env-guard`](skills/env-guard/SKILL.md) | `security` | Stops agents from printing `.env` values, hardcoding fallback secrets, or exposing server-only vars on the client. | Env reads, Next.js/Vite client bundles, secret handling |
+| [`diff-scope-lock`](skills/diff-scope-lock/SKILL.md) | `guardrail` | Locks edits to files/functions tied to the requested fix, refusing unrequested refactors, reformatting, or library swaps. | Bug fixes, targeted patches, anti-creep enforcement |
+| [`schema-migration-check`](skills/schema-migration-check/SKILL.md) | `guardrail` | Runs a pre-flight safety checklist before DB schema or API payload changes to catch breaking changes, missing backfills, and RLS gaps. | SQL/ORM migrations, API contract changes, new tables |
+| [`test-before-done`](skills/test-before-done/SKILL.md) | `testing` | Blocks premature "done" claims until edge cases, failure modes, and concrete verification steps are checked. | Pre-completion checks, bug fixes, feature verification |
+| [`error-boundary-craft`](skills/error-boundary-craft/SKILL.md) | `guardrail` | Ensures async calls, API routes, and UI states handle timeouts, empty states, and malformed responses without leaking stack traces. | `fetch`/API routes, async UI states, error handling |
 
 ---
 
