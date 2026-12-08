@@ -6,6 +6,8 @@
 
 **Zero-Install, Agent-Native Skills Warehouse for AI Coding Agents**
 
+🌐 **[Explore Zaarvy Skills](https://zaarvy.in/skills)**
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Anthropic Agent Standard](https://img.shields.io/badge/Standard-Anthropic%20Agent%20Skills-7C3AED.svg)](https://github.com/anthropics)
 [![Compatibility](https://img.shields.io/badge/Agents-Claude%20Code%20%7C%20Cursor%20%7C%20Antigravity-orange.svg)](#-agent-compatibility--quickstart)
