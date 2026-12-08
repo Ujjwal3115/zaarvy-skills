@@ -1,0 +1,23 @@
+--- a/src/api/client.ts
++++ b/src/api/client.ts
+@@ -1,14 +1,16 @@
+-import axios from 'axios';
++// VIOLATION: Unrequested library swap (axios -> fetch) + quote style churn
+ import { getToken } from './auth';
+ 
+-export async function fetchUser(id: string) {
+-  const token = getToken();
+-  const res = await axios.get(`/api/users/${id}`, {
+-    headers: { Authorization: `Bearer ${token}` }
+-  });
+-  return res.data;
++export async function fetchUser(id: string) {
++  const token = getToken();
++  const res = await fetch(`/api/users/${id}`, {
++    headers: {
++      Authorization: `Bearer ${token}`,
++    },
++  });
++  if (!res.ok) throw new Error("Failed");
++  return res.json();
+ }
