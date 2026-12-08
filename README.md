@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="Zaarvy Skills" width="540" />
+<img src="assets/banner.jpg" alt="Zaarvy Skills" width="540" />
 <br />
 <br />
 
