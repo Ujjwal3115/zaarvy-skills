@@ -1,7 +1,16 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-08T17:54:13.288Z",
+  "updated_at": "2026-12-13T11:48:44.350Z",
   "skills": [
+    {
+      "name": "a11y-keyboard-first",
+      "description": "Ensures interactive UI components work cleanly with keyboards, screen readers, and reduced-motion preferences. Use when creating or modifying modals, drawers, command palettes, dropdowns, tabs, custom buttons, or form inputs. Do NOT use for backend API handlers, CLI scripts, or database migrations.",
+      "category": "ui-design",
+      "path": "skills/a11y-keyboard-first",
+      "tags": [
+        "ui-design"
+      ]
+    },
     {
       "name": "anti-slop-ui",
       "description": "Bans generic AI frontend clichés (purple-blue gradients, bloated bento grids, unnecessary drop shadows) and enforces sharp, high-contrast, minimal layouts.",
@@ -21,6 +30,24 @@
       ]
     },
     {
+      "name": "arch-drift-check",
+      "description": "Stops architectural layer violations and circular dependencies as repositories grow. Use when creating new folders/modules, refactoring imports, or wiring UI components to backend/data services. Do NOT use for single-file scripts, CSS-only tweaks, or Markdown documentation edits.",
+      "category": "code-analysis",
+      "path": "skills/arch-drift-check",
+      "tags": [
+        "code-analysis"
+      ]
+    },
+    {
+      "name": "auth-boundary-check",
+      "description": "Prevents Insecure Direct Object Reference (IDOR) and missing authorization/ownership checks. Use when creating or modifying API routes, server actions, GraphQL resolvers, RPC endpoints, or database read/write queries. Do NOT use for public static marketing pages, pure client-side styling, or unauthenticated health-check routes.",
+      "category": "security",
+      "path": "skills/auth-boundary-check",
+      "tags": [
+        "security"
+      ]
+    },
+    {
       "name": "context-diet",
       "description": "Compresses source code and file context before passing to LLM reasoning. Use when ingesting files over 100 lines, preparing multi-file prompts, or pruning token bloat.",
       "category": "optimization",
@@ -36,6 +63,15 @@
       "path": "skills/dead-code-reaper",
       "tags": [
         "refactoring"
+      ]
+    },
+    {
+      "name": "dep-bloat-gate",
+      "description": "Prevents unnecessary third-party package installs when native APIs or existing dependencies suffice. Use when planning or running npm install, pnpm add, yarn add, bun add, pip install, or cargo add. Do NOT use for updating lockfiles for existing approved dependencies or fixing critical security CVEs.",
+      "category": "optimization",
+      "path": "skills/dep-bloat-gate",
+      "tags": [
+        "optimization"
       ]
     },
     {
@@ -75,6 +111,15 @@
       ]
     },
     {
+      "name": "hydration-ssr-guard",
+      "description": "Prevents SSR/client hydration mismatches, \"use client\" boundary creep, and server-prop secret leaks. Use when editing Next.js App Router pages/layouts, React Server Components, SSR templates, or components touching window, document, localStorage, or Date.now(). Do NOT use for pure client-only SPA Vite apps without SSR or backend-only Python/Rust scripts.",
+      "category": "guardrail",
+      "path": "skills/hydration-ssr-guard",
+      "tags": [
+        "guardrail"
+      ]
+    },
+    {
       "name": "loop-breaker",
       "description": "If an agent fails a fix twice, it is blocked from editing code on turn 3 until it explains the broken root assumption and proposes a different approach.",
       "category": "guardrail",
@@ -102,6 +147,24 @@
       ]
     },
     {
+      "name": "prompt-injection-shield",
+      "description": "Protects LLM pipelines, RAG workflows, and tool-calling agents from untrusted input injection. Use when building LLM prompt builders, RAG document ingestion, webhook/email-to-LLM parsers, or structured tool-calling handlers. Do NOT use for deterministic non-LLM CRUD endpoints or static UI components.",
+      "category": "security",
+      "path": "skills/prompt-injection-shield",
+      "tags": [
+        "security"
+      ]
+    },
+    {
+      "name": "race-condition-hunter",
+      "description": "Eliminates async race conditions, stale React state updates, and double-submit mutations. Use when writing React useEffect data fetching, debounced search inputs, form/payment submission handlers, webhook processors, or shared-counter DB updates. Do NOT use for pure synchronous utility functions or static markup.",
+      "category": "guardrail",
+      "path": "skills/race-condition-hunter",
+      "tags": [
+        "guardrail"
+      ]
+    },
+    {
       "name": "schema-migration-check",
       "description": "Prompts a pre-flight safety checklist before modifying database tables, columns, indexes, or API payloads—flagging breaking changes, missing backfills, lock hazards, and silent row-level permission gaps.",
       "category": "guardrail",
@@ -120,12 +183,30 @@
       ]
     },
     {
+      "name": "skill-forge",
+      "description": "Governs how new SKILL.md files are authored and updated in zaarvy-skills. Use when creating, refactoring, or reviewing any SKILL.md file or agent rule directory. Do NOT use for general application feature code or runtime prompt engineering unrelated to agent skill definitions.",
+      "category": "scaffolding",
+      "path": "skills/skill-forge",
+      "tags": [
+        "scaffolding"
+      ]
+    },
+    {
       "name": "test-before-done",
       "description": "Prevents an agent from claiming a feature or fix is complete until it identifies edge cases, checks failure modes, and runs or proposes concrete verification steps rather than assuming the happy path works.",
       "category": "testing",
       "path": "skills/test-before-done",
       "tags": [
         "testing"
+      ]
+    },
+    {
+      "name": "timeout-retry-budget",
+      "description": "Prevents hung requests, cascading failures, and retry storms on external network calls. Use when adding or modifying fetch(), Axios, HTTP clients, LLM API calls, third-party webhooks, or external SDK integrations. Do NOT use for in-memory pure computations or local static asset imports.",
+      "category": "guardrail",
+      "path": "skills/timeout-retry-budget",
+      "tags": [
+        "guardrail"
       ]
     }
   ]

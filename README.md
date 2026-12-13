@@ -47,6 +47,15 @@
 | [`schema-migration-check`](skills/schema-migration-check/SKILL.md) | `guardrail` | Runs a pre-flight safety checklist before DB schema or API payload changes to catch breaking changes, missing backfills, and RLS gaps. | SQL/ORM migrations, API contract changes, new tables |
 | [`test-before-done`](skills/test-before-done/SKILL.md) | `testing` | Blocks premature "done" claims until edge cases, failure modes, and concrete verification steps are checked. | Pre-completion checks, bug fixes, feature verification |
 | [`error-boundary-craft`](skills/error-boundary-craft/SKILL.md) | `guardrail` | Ensures async calls, API routes, and UI states handle timeouts, empty states, and malformed responses without leaking stack traces. | `fetch`/API routes, async UI states, error handling |
+| [`skill-forge`](skills/skill-forge/SKILL.md) | `scaffolding` | Governs `SKILL.md` authoring, frontmatter schema, `<300` line budgets, and `verify-skills.js --sync` compliance. | Creating or refactoring `SKILL.md` files |
+| [`auth-boundary-check`](skills/auth-boundary-check/SKILL.md) | `security` | Prevents IDOR and missing ownership/role checks on API routes, server actions, and DB queries. | API routes, resolvers, DB reads/writes |
+| [`prompt-injection-shield`](skills/prompt-injection-shield/SKILL.md) | `security` | Isolates untrusted input in `<untrusted_context>` delimiters and validates LLM outputs with strict schemas. | LLM prompts, RAG ingestion, tool-calling |
+| [`race-condition-hunter`](skills/race-condition-hunter/SKILL.md) | `guardrail` | Eliminates `useEffect` stale state, double-submit mutations, and non-atomic DB read-modify-write bugs. | `useEffect` fetches, forms, shared counters |
+| [`timeout-retry-budget`](skills/timeout-retry-budget/SKILL.md) | `guardrail` | Enforces `AbortSignal.timeout` and bounded jittered retries on idempotent transient network failures. | `fetch`/Axios, LLM APIs, webhooks |
+| [`dep-bloat-gate`](skills/dep-bloat-gate/SKILL.md) | `optimization` | Blocks unnecessary package installs when native APIs or existing dependencies suffice in `<40` lines. | `npm install`, `pnpm add`, `pip install` |
+| [`hydration-ssr-guard`](skills/hydration-ssr-guard/SKILL.md) | `guardrail` | Prevents SSR hydration mismatches, `"use client"` boundary creep, and server-prop secret leaks. | Next.js App Router, RSCs, `window`/`localStorage` |
+| [`a11y-keyboard-first`](skills/a11y-keyboard-first/SKILL.md) | `ui-design` | Enforces semantic HTML, `:focus-visible`, `aria-label`, `Escape` dismissal, and reduced-motion support. | Modals, drawers, dropdowns, custom controls |
+| [`arch-drift-check`](skills/arch-drift-check/SKILL.md) | `code-analysis` | Stops UI-to-DB layer violations, circular imports, and ad-hoc folder drift. | New modules, import refactors, service wiring |
 
 ---
 
