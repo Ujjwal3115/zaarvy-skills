@@ -56,6 +56,16 @@
 | [`hydration-ssr-guard`](skills/hydration-ssr-guard/SKILL.md) | `guardrail` | Prevents SSR hydration mismatches, `"use client"` boundary creep, and server-prop secret leaks. | Next.js App Router, RSCs, `window`/`localStorage` |
 | [`a11y-keyboard-first`](skills/a11y-keyboard-first/SKILL.md) | `ui-design` | Enforces semantic HTML, `:focus-visible`, `aria-label`, `Escape` dismissal, and reduced-motion support. | Modals, drawers, dropdowns, custom controls |
 | [`arch-drift-check`](skills/arch-drift-check/SKILL.md) | `code-analysis` | Stops UI-to-DB layer violations, circular imports, and ad-hoc folder drift. | New modules, import refactors, service wiring |
+| [`remotion-motion-craft`](skills/remotion-motion-craft/SKILL.md) | `scaffolding` | Scaffolds programmatic Remotion videos with FPS-derived timing, clamped springs, and render verification. | Remotion compositions, `useCurrentFrame`, programmatic video |
+| [`ffmpeg-safe-pipeline`](skills/ffmpeg-safe-pipeline/SKILL.md) | `devops` | Enforces `ffprobe` pre-inspection, non-destructive outputs, `yuv420p` + `faststart` flags, and post-render checks. | FFmpeg trimming, resizing, encoding, audio normalization |
+| [`storyboard-to-frames`](skills/storyboard-to-frames/SKILL.md) | `scaffolding` | Converts rough video ideas into continuity-locked multi-shot tables with 2s hooks and mobile safe zones. | AI video reels, Google Flow / Veo / ComfyUI shots |
+| [`captions-and-audio-polish`](skills/captions-and-audio-polish/SKILL.md) | `optimization` | Enforces safe-margin subtitles (3–5 words/line), verified timestamps, `-14 LUFS` voiceovers, and ducked music. | SRT/ASS subtitles, Whisper captions, voiceover mixing |
+| [`editorial-svg-diagram`](skills/editorial-svg-diagram/SKILL.md) | `ui-design` | Produces crisp self-contained SVG diagrams with explicit `viewBox`, strict color tokens, and clean connectors. | Architecture diagrams, system flows, slide visuals |
+| [`image-gen-router`](skills/image-gen-router/SKILL.md) | `ui-design` | Routes deterministic visuals to code-native SVG/HTML and enforces structured specs for raster AI prompts. | Logos, posters, UI mockups, product shots, thumbnails |
+| [`taste-and-art-direction`](skills/taste-and-art-direction/SKILL.md) | `ui-design` | Visual critique and desktop/mobile browser QA gate that eliminates generic AI-template layouts. | Landing page reviews, visual polish, browser QA |
+| [`pushback-first`](skills/pushback-first/SKILL.md) | `guardrail` | Catches XY problems and over-engineering in one `<5`-line pushback before writing code, then executes decisively. | Complex features, premature abstractions, heavy infra |
+| [`humanizer-copy`](skills/humanizer-copy/SKILL.md) | `refactoring` | Strips robotic LLM clichés, hollow hype, and excessive em-dashes from developer writing. | READMEs, landing copy, release notes, social drafts |
+| [`doubt-driven-review`](skills/doubt-driven-review/SKILL.md) | `code-analysis` | Runs an adversarial `CLAIM -> EXTRACT -> DOUBT -> RECONCILE` self-audit on high-stakes code changes. | Auth, billing, migrations, concurrency, legacy code |
 
 ---
 

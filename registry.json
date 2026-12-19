@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-13T11:48:44.350Z",
+  "updated_at": "2026-12-19T16:51:29.382Z",
   "skills": [
     {
       "name": "a11y-keyboard-first",
@@ -48,6 +48,15 @@
       ]
     },
     {
+      "name": "captions-and-audio-polish",
+      "description": "Enforces broadcast-clean subtitles and audio mixing for short-form and demo videos. Use when adding Whisper/SRT/ASS captions, burning subtitles into video, syncing voiceovers, or mixing background music. Do NOT use for silent UI micro-interactions or text-only documentation.",
+      "category": "optimization",
+      "path": "skills/captions-and-audio-polish",
+      "tags": [
+        "optimization"
+      ]
+    },
+    {
       "name": "context-diet",
       "description": "Compresses source code and file context before passing to LLM reasoning. Use when ingesting files over 100 lines, preparing multi-file prompts, or pruning token bloat.",
       "category": "optimization",
@@ -84,6 +93,24 @@
       ]
     },
     {
+      "name": "doubt-driven-review",
+      "description": "Runs an adversarial pre-ship self-audit on high-stakes code changes. Use when modifying authentication, billing/payments, database migrations, concurrency logic, security boundaries, or unfamiliar legacy modules. Do NOT use for trivial copy edits, CSS tweaks, or formatting-only commits.",
+      "category": "code-analysis",
+      "path": "skills/doubt-driven-review",
+      "tags": [
+        "code-analysis"
+      ]
+    },
+    {
+      "name": "editorial-svg-diagram",
+      "description": "Produces crisp, self-contained HTML/SVG technical diagrams instead of cramped Mermaid charts. Use when creating architecture diagrams, system flows, comparison matrices, timelines, or technical illustrations for docs, slides, or social posts. Do NOT use for photorealistic imagery, hand-drawn illustrations, or runtime charting libraries (Chart.js/Recharts).",
+      "category": "ui-design",
+      "path": "skills/editorial-svg-diagram",
+      "tags": [
+        "ui-design"
+      ]
+    },
+    {
       "name": "env-auditor",
       "description": "Cross-checks process.env, os.getenv, and configuration calls across the repository against .env.example to catch missing, mismatched, or leaked variables before deployment.",
       "category": "devops",
@@ -111,12 +138,39 @@
       ]
     },
     {
+      "name": "ffmpeg-safe-pipeline",
+      "description": "Ensures non-destructive, verified FFmpeg video/audio processing without hallucinated flags. Use when trimming, cropping, resizing, concatenating, converting formats, generating GIFs, or normalizing audio with FFmpeg. Do NOT use for programmatic React video creation (use remotion-motion-craft) or AI video generation prompts.",
+      "category": "devops",
+      "path": "skills/ffmpeg-safe-pipeline",
+      "tags": [
+        "devops"
+      ]
+    },
+    {
+      "name": "humanizer-copy",
+      "description": "Strips robotic LLM phrasing and hollow hype from developer writing. Use when writing or editing READMEs, landing page copy, release notes, changelogs, blog posts, or LinkedIn/social drafts. Do NOT use for source code, legal contracts, or strict API reference tables.",
+      "category": "refactoring",
+      "path": "skills/humanizer-copy",
+      "tags": [
+        "refactoring"
+      ]
+    },
+    {
       "name": "hydration-ssr-guard",
       "description": "Prevents SSR/client hydration mismatches, \"use client\" boundary creep, and server-prop secret leaks. Use when editing Next.js App Router pages/layouts, React Server Components, SSR templates, or components touching window, document, localStorage, or Date.now(). Do NOT use for pure client-only SPA Vite apps without SSR or backend-only Python/Rust scripts.",
       "category": "guardrail",
       "path": "skills/hydration-ssr-guard",
       "tags": [
         "guardrail"
+      ]
+    },
+    {
+      "name": "image-gen-router",
+      "description": "Routes visual requests to the right medium (code-native SVG/HTML vs. raster AI generation) and enforces clean raster prompts. Use when handling any request to generate logos, posters, mockups, product shots, thumbnails, or visual assets. Do NOT use for pure text editing or non-visual backend work.",
+      "category": "ui-design",
+      "path": "skills/image-gen-router",
+      "tags": [
+        "ui-design"
       ]
     },
     {
@@ -156,12 +210,30 @@
       ]
     },
     {
+      "name": "pushback-first",
+      "description": "Catches flawed premises, over-engineering, and XY problems once before writing code. Use when handling complex feature requests, architectural changes, or instructions that introduce unnecessary dependencies, abstractions, or breaking complexity. Do NOT use for simple, unambiguous bug fixes, typo corrections, or tasks where the user already confirmed the exact approach.",
+      "category": "guardrail",
+      "path": "skills/pushback-first",
+      "tags": [
+        "guardrail"
+      ]
+    },
+    {
       "name": "race-condition-hunter",
       "description": "Eliminates async race conditions, stale React state updates, and double-submit mutations. Use when writing React useEffect data fetching, debounced search inputs, form/payment submission handlers, webhook processors, or shared-counter DB updates. Do NOT use for pure synchronous utility functions or static markup.",
       "category": "guardrail",
       "path": "skills/race-condition-hunter",
       "tags": [
         "guardrail"
+      ]
+    },
+    {
+      "name": "remotion-motion-craft",
+      "description": "Scaffolds programmatic React videos in Remotion with real motion-design timing and render verification. Use when creating or editing Remotion compositions, useCurrentFrame/interpolate/spring animations, or programmatic video templates. Do NOT use for static React web UI, CSS hover transitions, or raw FFmpeg CLI trimming.",
+      "category": "scaffolding",
+      "path": "skills/remotion-motion-craft",
+      "tags": [
+        "scaffolding"
       ]
     },
     {
@@ -189,6 +261,24 @@
       "path": "skills/skill-forge",
       "tags": [
         "scaffolding"
+      ]
+    },
+    {
+      "name": "storyboard-to-frames",
+      "description": "Converts rough video/reel concepts into structured, visually consistent multi-shot plans before calling image/video generators. Use when planning multi-scene AI videos, short-form reels, Google Flow / Veo / ComfyUI shots, or keyframe sequences. Do NOT use for single static icon/diagram tasks or backend code changes.",
+      "category": "scaffolding",
+      "path": "skills/storyboard-to-frames",
+      "tags": [
+        "scaffolding"
+      ]
+    },
+    {
+      "name": "taste-and-art-direction",
+      "description": "Acts as a visual critique and browser QA gate to prevent generic AI template layouts. Use when reviewing or polishing landing pages, web apps, posters, slides, or visual components before shipping. Do NOT use for backend APIs, CLI scripts, or database schemas.",
+      "category": "ui-design",
+      "path": "skills/taste-and-art-direction",
+      "tags": [
+        "ui-design"
       ]
     },
     {
