@@ -1,0 +1,9 @@
+<!-- VIOLATION: Missing viewBox, 8px unreadable text, heavy shadow, line overlaps node text -->
+<svg width="300" height="100">
+  <defs>
+    <filter id="muddy"><feDropShadow dx="4" dy="8" stdDeviation="12" flood-color="#000"/></filter>
+  </defs>
+  <rect x="10" y="10" width="90" height="40" fill="#7c3aed" filter="url(#muddy)"/>
+  <text x="20" y="30" font-size="8" fill="#ccc">Client App</text>
+  <line x1="50" y1="30" x2="220" y2="30" stroke="#ff00ff" stroke-width="3"/>
+</svg>
