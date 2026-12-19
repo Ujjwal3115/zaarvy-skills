@@ -1,0 +1,7 @@
+1
+00:00:00,000 --> 00:00:05,200
+Hey everyone today we are going to deploy our super fast react app using next js and f f mpeg on cloud flare workers
+
+2
+00:00:04,800 --> 00:00:08,000
+Watch how easy it is to configure post gress sql with prisma
